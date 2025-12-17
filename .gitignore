@@ -1,0 +1,6 @@
+
+# Large data / outputs (project-specific)
+runs/
+extracted/
+enwik9
+wiki_en_ready.txt
